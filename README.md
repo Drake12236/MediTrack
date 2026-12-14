@@ -220,9 +220,11 @@ database\run_all.bat                          # 14 database rule tests (see docs
 
 | Name | Student ID | Role |
 |---|---|---|
-| _Member 1_ | _ID_ | Database design & SQL |
-| _Member 2_ | _ID_ | OOP models & integration |
-| _Member 3_ | _ID_ | PyQt6 interface & documentation |
+| Emeric W Bright | 905005475 | Database design & SQL |
+|Alfreda V Dumbuya |905005462  | OOP models & integration |
+| Abdulai Deam | 905005560 | PyQt6 interface & documentation |
+| Abubakarr Bah | 905005724 | 
+| Destiny M Koroma|905005458|
 
 Lecturer added as a GitHub collaborator: Amandus Benjamin Coker.
 
